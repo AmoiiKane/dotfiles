@@ -1,0 +1,80 @@
+* {
+    font-family: JetBrainsMono Nerd Font;
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background: #0d0010;
+    border: 1px solid #8b0000;
+    border-radius: 20px;
+    padding: 4px 16px;
+    margin-top: 0;
+}
+
+/* Workspaces */
+#workspaces button {
+    color: #4a0010;
+    padding: 0 6px;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+#workspaces button.active {
+    color: #cc0000;
+    text-shadow: 0 0 10px #cc0000;
+}
+
+#workspaces button:hover {
+    color: #ff1a1a;
+    background: rgba(139, 0, 0, 0.2);
+    border-radius: 12px;
+}
+
+/* Clock */
+#clock {
+    color: #e8d5d5;
+    padding: 0 8px;
+}
+
+/* Right modules */
+#cpu, #memory, #network, #pulseaudio, #battery {
+    color: #e8d5d5;
+    padding: 0 8px;
+}
+
+#cpu:hover, #memory:hover,
+#network:hover, #pulseaudio:hover {
+    color: #cc0000;
+    text-shadow: 0 0 8px #cc0000;
+    transition: all 0.3s ease;
+}
+
+/* Battery states */
+#battery.warning {
+    color: #aa1122;
+}
+
+#battery.critical {
+    color: #cc0000;
+    text-shadow: 0 0 10px #cc0000;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    from { opacity: 1; }
+    to   { opacity: 0.3; }
+}
+
+/* Separator between right modules */
+#cpu, #memory, #network, #pulseaudio {
+    border-right: 1px solid #2a0020;
+}
